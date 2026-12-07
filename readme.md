@@ -57,13 +57,13 @@ All models were evaluated on a stratified 80/20 train-test split (`24,000` train
 ## 📁 Repository Structure
 
 ```text
-├── app.py                          # Streamlit web application UI for real-time predictions
-├── train_pipeline.py               # Full EDA, preprocessing, model training & evaluation script
 ├── Credit_Card_Default.csv         # Raw dataset
+├── Credit_Card_Defaulter.ipynb     # Full EDA, preprocessing, model training & evaluation script
+├── Credit_Card_Defaulter.py        # Streamlit web application UI for real-time predictions
+└── redame.md                       # Project documentation
 ├── credit_default_artifacts.pkl    # Serialized best model + fitted scalers/transformers
-├── model_comparison_results.csv    # Exported benchmark table of all 10 algorithms
 ├── requirements.txt                # Python dependencies for local & Streamlit Cloud execution
-└── README.md                       # Project documentation
+
 ```
 
 ---
@@ -81,10 +81,10 @@ cd credit-card-default-prediction
 pip install -r requirements.txt
 ```
 
-### 3. Run the Training & EDA Pipeline (Optional)
-Generates all EDA charts, ROC-AUC plots, `model_comparison_results.csv`, and `credit_default_artifacts.pkl`:
+### 3. Run the Training & EDA Pipeline
+Generates all EDA charts, ROC-AUC plots, and `credit_default_artifacts.pkl`:
 ```bash
-python train_pipeline.py
+Credit_Card_Defaulter.py
 ```
 
 ### 4. Launch the Streamlit Application
@@ -97,11 +97,12 @@ The application will open automatically in your browser at `http://localhost:850
 
 ## ☁️ Deploying on Streamlit Community Cloud
 
-1. Push `app.py`, `requirements.txt`, and `Credit_Card_Default.csv` (or `credit_default_artifacts.pkl`) to a public or private GitHub repository.
+1. Push `Credit_Card_Defaulter.py`, `requirements.txt`, and `Credit_Card_Default.csv` (or `credit_default_artifacts.pkl`) to a public or private GitHub repository.
 2. Sign in to [share.streamlit.io](https://share.streamlit.io) with your GitHub account.
 3. Click **New app**, select your repository and branch, and set **Main file path** to `app.py`.
 4. Click **Deploy** to publish your live interactive prediction app.
 
+# [MY LIVE MODEL]()
 ---
 
 ## 🛠️ Tech Stack
