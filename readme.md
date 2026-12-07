@@ -102,7 +102,7 @@ The application will open automatically in your browser at `http://localhost:850
 3. Click **New app**, select your repository and branch, and set **Main file path** to `app.py`.
 4. Click **Deploy** to publish your live interactive prediction app.
 
-# [MY LIVE MODEL]()
+## [MY LIVE MODEL](https://credit-card-defaulter-prediction-sugamsagar-ds458.streamlit.app/)
 ---
 
 ## 🛠️ Tech Stack
